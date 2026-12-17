@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="VIVA VPN — فروشگاه و مدیریت سرویس">
+  <title>VIVA — فروشگاه آنلاین</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/app.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-mark"><span>V</span><i></i></div>
+        <div><div class="brand-name">VIVA<span>VPN</span></div><div class="brand-caption" data-i18n="brandCaption">اتصال هوشمند، تجربه روان</div></div>
+      </div>
+      <div class="top-actions">
+        <span class="preview-chip"><b></b><span data-i18n="preview">پیش‌نمایش</span></span>
+        <button class="icon-btn" id="languageButton" aria-label="تغییر زبان" title="Language">文</button>
+      </div>
+    </header>
+
+    <section class="page active" id="page-home" data-page="home">
+      <div class="welcome-row">
+        <div><p class="eyebrow" data-i18n="welcomeEyebrow">پنل اختصاصی شما</p><h1><span data-i18n="hello">سلام،</span> <strong id="userName">کاربر عزیز</strong> 👋</h1><p class="muted" data-i18n="welcomeSub">همه سرویس‌ها و خریدها، یک‌جا و همیشه در دسترس.</p></div>
+        <div class="avatar" id="userAvatar">V</div>
+      </div>
+
+      <article class="hero-card glass-card">
+        <div class="hero-glow"></div><div class="hero-content">
+          <div class="hero-label"><span class="status-dot"></span><span data-i18n="heroStatus">مدیریت سرویس‌های VIVA</span></div>
+          <div class="hero-title" data-i18n="heroTitle">اتصال پایدار،<br>مدیریت ساده‌تر.</div>
+          <p data-i18n="heroText">سرویس خودت را انتخاب کن، وضعیتش را ببین و هر زمان لازم بود تمدیدش کن.</p>
+          <button class="primary-btn" data-go="buy"><span data-i18n="buyNow">مشاهده سرویس‌ها</span><span class="btn-arrow">↙</span></button>
+        </div>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-spark">✦</div>
+      </article>
+
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="overview">نمای کلی</p><h2 data-i18n="accountSummary">خلاصه حساب</h2></div><span class="live-pill"><i></i><span data-i18n="demoData">داده نمونه</span></span></div>
+      <div class="stat-grid">
+        <article class="stat-card glass-card"><div class="stat-icon violet">◈</div><div class="stat-label" data-i18n="activeServices">سرویس فعال</div><div class="stat-value">۱</div><div class="stat-foot" data-i18n="activeServiceHint">در این پیش‌نمایش</div></article>
+        <article class="stat-card glass-card"><div class="stat-icon mint">◉</div><div class="stat-label" data-i18n="walletBalance">موجودی کیف پول</div><div class="stat-value"><span>—</span></div><div class="stat-foot" data-i18n="walletHint">پس از اتصال به Backend</div></article>
+      </div>
+
+      <div class="section-heading compact"><div><p class="eyebrow" data-i18n="yourService">سرویس شما</p><h2 data-i18n="activePlan">سرویس فعال اخیر</h2></div><button class="text-btn" data-go="services" data-i18n="seeAll">مشاهده همه</button></div>
+      <article class="service-card glass-card" data-open-service="demo">
+        <div class="service-card-top"><div class="service-symbol">⌁</div><span class="service-state"><i></i><span data-i18n="demoActive">نمونه فعال</span></span></div>
+        <div class="service-name">VIVA Demo <span class="service-device">Emad-PC</span></div>
+        <div class="service-meta"><span data-i18n="traffic">حجم</span><b>۳۰ GB</b><span class="meta-separator">•</span><span data-i18n="validity">اعتبار</span><b>۳۰ روز</b></div>
+        <div class="usage-line"><div class="usage-label"><span data-i18n="sampleUsage">مصرف نمونه</span><strong>۱۲.۴ / ۳۰ GB</strong></div><div class="progress"><span style="width:41%"></span></div></div>
+        <div class="service-card-bottom"><span class="muted small" data-i18n="notSynced">هنوز به پنل واقعی متصل نیست</span><span class="detail-arrow">←</span></div>
+      </article>
+      <div class="quick-actions"><button class="quick-action" data-go="services"><span>▤</span><b data-i18n="myServices">سرویس‌های من</b><small data-i18n="manageConnections">مدیریت اتصال‌ها</small></button><button class="quick-action" data-go="support"><span>◌</span><b data-i18n="supportTitle">پشتیبانی</b><small data-i18n="weAreHere">کنارت هستیم</small></button></div>
+    </section>
+
+    <section class="page" id="page-services" data-page="services">
+      <div class="page-heading"><p class="eyebrow" data-i18n="yourServices">اشتراک‌های شما</p><h1 data-i18n="servicesTitle">سرویس‌ها</h1><p class="muted" data-i18n="servicesDescription">وضعیت، حجم و زمان اعتبار سرویس‌ها را مدیریت کن.</p></div>
+      <div class="filter-row"><button class="filter-chip selected" data-filter="all" data-i18n="all">همه</button><button class="filter-chip" data-filter="active" data-i18n="active">فعال</button><button class="filter-chip" data-filter="expired" data-i18n="expired">منقضی</button></div>
+      <article class="service-card glass-card service-list-card" data-open-service="demo">
+        <div class="service-card-top"><div class="service-symbol">⌁</div><span class="service-state"><i></i><span data-i18n="demoActive">نمونه فعال</span></span></div>
+        <div class="service-name">VIVA Demo <span class="service-device">Emad-PC</span></div>
+        <div class="service-meta"><span data-i18n="traffic">حجم</span><b>۳۰ GB</b><span class="meta-separator">•</span><span data-i18n="remaining">باقی‌مانده</span><b>۱۷.۶ GB</b></div>
+        <div class="usage-line"><div class="usage-label"><span data-i18n="used">مصرف‌شده</span><strong>۴۱٪</strong></div><div class="progress"><span style="width:41%"></span></div></div>
+        <div class="service-card-bottom"><span class="muted small" data-i18n="demoServiceInfo">جزئیات نمایشی — بدون اتصال پنل</span><span class="detail-arrow">←</span></div>
+      </article>
+      <div class="empty-note glass-card"><span>ⓘ</span><p data-i18n="serviceDemoNote">این سرویس فقط برای نمایش ظاهر برنامه است. اطلاعات واقعی باید از پنل سرویس دریافت شود.</p></div>
+    </section>
+
+    <section class="page" id="page-buy" data-page="buy">
+      <div class="page-heading"><p class="eyebrow" data-i18n="storeEyebrow">فروشگاه VIVA</p><h1 data-i18n="buyTitle">خرید سرویس</h1><p class="muted" data-i18n="buyDescription">پلن مناسب خودت را انتخاب یا حجم دلخواهت را مشخص کن.</p></div>
+      <div class="category-row"><button class="category-chip selected" data-category="all" data-i18n="allPlans">همه پلن‌ها</button><button class="category-chip" data-category="popular" data-i18n="popular">محبوب</button><button class="category-chip" data-category="economic" data-i18n="economic">اقتصادی</button></div>
+      <div class="product-grid">
+        <article class="product-card glass-card" data-category="economic"><div class="product-top"><span class="product-icon">◌</span><span class="product-tag">VIVA</span></div><h3 data-i18n="starterPlan">شروع</h3><p data-i18n="starterDesc">برای استفاده روزمره</p><div class="product-spec"><strong>۳۰ <small>GB</small></strong><span>•</span><span data-i18n="thirtyDays">۳۰ روز</span></div><div class="product-price" data-i18n="priceFromServer">قیمت از سرور دریافت می‌شود</div><button class="outline-btn choose-plan" data-plan="starter" data-i18n="choosePlan">انتخاب پلن</button></article>
+        <article class="product-card glass-card featured" data-category="popular"><div class="featured-ribbon" data-i18n="popular">محبوب</div><div class="product-top"><span class="product-icon">✧</span><span class="product-tag">VIVA+</span></div><h3 data-i18n="proPlan">پیشرفته</h3><p data-i18n="proDesc">برای چند دستگاه شخصی</p><div class="product-spec"><strong>۶۰ <small>GB</small></strong><span>•</span><span data-i18n="thirtyDays">۳۰ روز</span></div><div class="product-price" data-i18n="priceFromServer">قیمت از سرور دریافت می‌شود</div><button class="primary-btn choose-plan" data-plan="pro" data-i18n="choosePlan">انتخاب پلن</button></article>
+      </div>
+      <article class="custom-card glass-card"><div class="custom-heading"><div><p class="eyebrow" data-i18n="customVolume">انتخاب منعطف</p><h2 data-i18n="customGBTitle">حجم دلخواه</h2></div><span class="custom-icon">⌘</span></div><p class="muted" data-i18n="customGBDesc">حجم مورد نیازت را وارد کن؛ تعرفه نهایی پس از اتصال کاتالوگ نمایش داده می‌شود.</p><div class="range-top"><label for="volumeRange" data-i18n="volumeLabel">حجم موردنظر</label><strong><span id="volumeValue">۴۰</span> GB</strong></div><input id="volumeRange" type="range" min="5" max="100" step="5" value="40"><div class="range-ends"><span>۵ GB</span><span>۱۰۰ GB</span></div><label class="field-label" for="configName" data-i18n="configName">نام دلخواه سرویس</label><input class="text-field" id="configName" maxlength="32" placeholder="مثلاً My-iPhone" autocomplete="off"><div class="price-placeholder"><span data-i18n="estimatedPrice">مبلغ نهایی</span><b data-i18n="pendingPrice">پس از دریافت تعرفه</b></div><button class="primary-btn full-btn" id="customOrderButton"><span data-i18n="continue">ادامه سفارش</span><span>←</span></button></article>
+      <div class="security-note"><span>◇</span><span data-i18n="secureCheckout">قیمت‌گذاری و ثبت سفارش نهایی باید در Backend انجام شود.</span></div>
+    </section>
+
+    <section class="page" id="page-account" data-page="account">
+      <div class="page-heading"><p class="eyebrow" data-i18n="personalArea">فضای شخصی</p><h1 data-i18n="accountTitle">حساب کاربری</h1><p class="muted" data-i18n="accountDescription">تنظیمات و اطلاعات حساب تلگرام شما.</p></div>
+      <article class="profile-card glass-card"><div class="profile-avatar" id="profileAvatar">V</div><div class="profile-info"><h2 id="profileName">کاربر عزیز</h2><p id="profileUsername">@telegram_user</p><span class="profile-id" data-i18n="telegramProfile">پروفایل نمایشی تلگرام</span></div><span class="profile-edit">✎</span></article>
+      <div class="account-balance glass-card"><div><span data-i18n="walletBalance">موجودی کیف پول</span><small data-i18n="walletHint">پس از اتصال به Backend</small></div><strong>— <small>تومان</small></strong><button class="round-plus" id="topupButton">＋</button></div>
+      <div class="settings-list glass-card">
+        <button class="settings-item" id="languageRow"><span class="settings-icon">文</span><span><b data-i18n="language">زبان برنامه</b><small id="languageValue">فارسی</small></span><i>←</i></button>
+        <button class="settings-item" data-go="support"><span class="settings-icon">◌</span><span><b data-i18n="supportTitle">پشتیبانی</b><small data-i18n="contactSupport">ارتباط با تیم پشتیبانی</small></span><i>←</i></button>
+        <button class="settings-item" id="privacyButton"><span class="settings-icon">◇</span><span><b data-i18n="privacy">حریم خصوصی</b><small data-i18n="privacySub">اطلاعات و شرایط استفاده</small></span><i>←</i></button>
+      </div>
+      <div class="account-foot" data-i18n="accountFooter">EMAD × VIVA StoreBot · پیش‌نمایش رابط کاربری</div>
+    </section>
+
+    <section class="page" id="page-support" data-page="support">
+      <div class="page-heading"><p class="eyebrow" data-i18n="helpCenter">مرکز راهنمایی</p><h1 data-i18n="supportTitle">پشتیبانی</h1><p class="muted" data-i18n="supportDescription">برای پیگیری درخواست‌ها یا ثبت سؤال جدید از این بخش استفاده کن.</p></div>
+      <button class="primary-btn full-btn create-ticket" id="newTicketButton"><span data-i18n="newTicket">＋ ایجاد تیکت جدید</span><span>↙</span></button>
+      <div class="section-heading compact"><div><p class="eyebrow" data-i18n="requests">درخواست‌ها</p><h2 data-i18n="myTickets">تیکت‌های من</h2></div><span class="count-pill">۱</span></div>
+      <article class="ticket-card glass-card" id="demoTicket"><div class="ticket-top"><span class="ticket-number">#V-1024</span><span class="ticket-status" data-i18n="answered">پاسخ داده‌شده</span></div><h3 data-i18n="demoTicketTitle">راهنمای اتصال سرویس</h3><p data-i18n="demoTicketDescription">این یک نمونه نمایشی از کارت تیکت است.</p><div class="ticket-bottom"><span data-i18n="sampleTicket">تیکت نمونه</span><span>↙</span></div></article>
+      <div class="support-contact glass-card"><div class="support-orb">✦</div><div><b data-i18n="needHelp">کمک بیشتری لازم داری؟</b><p data-i18n="contactTeam">از طریق پشتیبانی رسمی با ما در ارتباط باش.</p></div><button id="contactButton">↗</button></div>
+    </section>
+
+    <nav class="tabbar glass-card" aria-label="ناوبری اصلی">
+      <button class="tab" data-tab="support"><span class="tab-icon">◌</span><span data-i18n="supportTitle">پشتیبانی</span></button>
+      <button class="tab" data-tab="services"><span class="tab-icon">▤</span><span data-i18n="servicesTitle">سرویس‌ها</span></button>
+      <button class="tab selected" data-tab="home"><span class="tab-icon home-icon">⌂</span><span data-i18n="home">خانه</span></button>
+      <button class="tab" data-tab="buy"><span class="tab-icon">＋</span><span data-i18n="buyTab">خرید</span></button>
+      <button class="tab" data-tab="account"><span class="tab-icon">◎</span><span data-i18n="accountTitle">حساب</span></button>
+      <span class="tab-indicator" aria-hidden="true"></span>
+    </nav>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <section class="modal glass-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="بستن">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>
